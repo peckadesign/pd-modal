@@ -281,7 +281,7 @@ export class MediaGalleryContentLoader extends BaseContentLoader implements Cont
 	private getPagesSummaryText(activePage: number): string {
 		const relation = this.relation as Relation
 
-		return `${activePage} ${this.i18n[this.getLanguage()].imageOf} ${relation.pages.length}`
+		return `${activePage} ${this.i18n[this.getLanguage()].imageOf} ${relation.relatedOpeners.length}`
 	}
 
 	private getLanguage(): string {
